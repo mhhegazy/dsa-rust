@@ -79,20 +79,24 @@ This repository is intended for:
 
 #### Linked List 
 
-- [ ] Reverse Linked List
+- [x] Reverse Linked List
       [[#206]](https://leetcode.com/problems/reverse-linked-list/) 
       src/linked_list/reverse_list.rs
-- [ ] Merge Two Sorted Lists 
+- [x] Merge Two Sorted Lists 
       [[#21]](https://leetcode.com/problems/merge-two-sorted-lists/)
       src/linked_list/merge_two_lists.rs
-- [ ] Linked List Cycle
+- [x] Linked List Cycle
       [[#141]](https://leetcode.com/problems/linked-list-cycle/)
-- [ ] Reorder List
+      src/linked_list/has_cycle.rs
+- [x] Reorder List
       [[#143]](https://leetcode.com/problems/reorder-list/)
-- [ ] Remove Nth Node From End of List
+      src/linked_list/reorder_list.rs
+- [x] Remove Nth Node From End of List
       [[#19]](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
-- [ ] Merge K Sorted Lists
+      src/linked_list/remove_nth_from_end.rs
+- [x] Merge K Sorted Lists
       [[#23]](https://leetcode.com/problems/merge-k-sorted-lists/)
+      src/linked_list/merge_k_lists.rs
 
 #### Trees
 
