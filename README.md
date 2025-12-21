@@ -15,16 +15,18 @@ This repository is intended for:
 
 #### Array & Hashing
 
-- [ ] Contains Duplicate
+- [x] Contains Duplicate
       [[#217]](https://leetcode.com/problems/contains-duplicate/)
+      [src/array_hashing/contains_duplicate.rs](src/array_hashing/contains_duplicate.rs)
 - [x] Valid Anagram
       [[#242]](https://leetcode.com/problems/valid-anagram/)
-      src/array_hashing/is_anagram.rs
+      [src/array_hashing/is_anagram.rs](src/array_hashing/is_anagram.rs)
 - [x] Two Sum
       [[#1]](https://leetcode.com/problems/two-sum/)
-      src/array_hashing/two_sum.rs
-- [ ] Group Anagrams
+      [src/array_hashing/two_sum.rs](src/array_hashing/two_sum.rs)
+- [x] Group Anagrams
       [[#49]](https://leetcode.com/problems/group-anagrams/)
+      [src/array_hashing/group_anagrams.rs](src/array_hashing/group_anagrams.rs)
 - [ ] Top K Frequent Elements
       [[#347]](https://leetcode.com/problems/top-k-frequent-elements/)
 - [ ] Encode and Decode Strings
@@ -100,12 +102,15 @@ This repository is intended for:
 
 #### Trees
 
-- [ ] Invert Binary Tree
+- [x] Invert Binary Tree
       [[#226]](https://leetcode.com/problems/invert-binary-tree/)
-- [ ] Maximum Depth of Binary Tree
+      src/trees/invert_tree.rs
+- [x] Maximum Depth of Binary Tree
       [[#104]](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
-- [ ] Same Tree
+      src/trees/max_depth.rs
+- [x] Same Tree
       [[#100]](https://leetcode.com/problems/same-tree/)
+      src/trees/is_same_tree.rs
 - [ ] Subtree of Another Tree
       [[#572]](https://leetcode.com/problems/subtree-of-another-tree/)
 - [ ] Lowest Common Ancestor of a Binary Search Tree
